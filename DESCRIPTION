@@ -1,0 +1,24 @@
+Package: swimviz
+Type: Package
+Title: Swimmer Plots for Longitudinal Subject Timelines
+Version: 0.0.0.9000
+Authors@R: person("Jianhua", "Zhu", email = "XiaoLi1991-star@users.noreply.github.com", role = c("aut", "cre"))
+Author: Jianhua Zhu [aut, cre]
+Maintainer: Jianhua Zhu <XiaoLi1991-star@users.noreply.github.com>
+Description: Creates swimmer plots for longitudinal subject timelines, with
+    polished clinical templates for treatment exposure, response intervals,
+    event markers, ongoing follow-up arrows, table-file input, automatic
+    layout, and swimmer-friendly export dimensions.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends:
+    R (>= 4.0.0)
+Imports:
+    ggplot2,
+    rlang
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

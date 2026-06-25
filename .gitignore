@@ -1,0 +1,13 @@
+.DS_Store
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+*.tar.gz
+*.Rcheck/
+current-output/
+release-output/
+dev/
+docs/superpowers/
+cran-comments.md

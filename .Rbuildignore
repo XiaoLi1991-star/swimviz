@@ -1,0 +1,12 @@
+^\.gitignore$
+^\.Rproj\.user$
+^.*\.Rproj$
+^README\.Rmd$
+^LICENSE\.md$
+^data-raw$
+^dev$
+^docs/superpowers$
+^scripts$
+^current-output$
+^release-output$
+^cran-comments\.md$
