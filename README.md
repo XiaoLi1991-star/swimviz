@@ -56,6 +56,17 @@ p
 save_swim(p, "swimmer-publication.png")
 ```
 
+Customize the x-axis title with `x_label`:
+
+```r
+swim_plot_clinical(
+  lanes = example_lanes,
+  intervals = example_intervals,
+  events = example_events,
+  x_label = "Time from treatment initiation (months)"
+)
+```
+
 Use the lighter second template with `style = "editorial"`:
 
 ```r
