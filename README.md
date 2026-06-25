@@ -3,6 +3,9 @@
 `swimviz` is an R package for publication-ready swimmer plots from simple
 clinical timeline tables.
 
+The plotting system is built on `ggplot2`, and returned plots are regular
+ggplot objects that can be further customized with ggplot2 layers.
+
 The package is developed as a standalone R package first, with a clean API that
 can later be wrapped by BioAgentsAI or other agent-driven plotting systems.
 
