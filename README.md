@@ -27,6 +27,11 @@ can later be wrapped by BioAgentsAI or other agent-driven plotting systems.
 - Generic lower-level API: `swim_plot()`, `swim_spec()`, `swim_data()`, and
   validation helpers remain available for custom workflows.
 
+## Try Online
+
+You can try the plotting workflow on BioAgentsAI:
+[https://bioagentsai.xyz/public/plots](https://bioagentsai.xyz/public/plots)
+
 ## Installation
 
 Install from a local checkout during development:
